@@ -7,18 +7,12 @@ const Deque = require('estructura/deque')
 ### Constructor
 
 ```javascript
-/**
- * @type {Deque}
- */
 const aDeque = new Deque()
 ```
 
 Or by using the static `.from()` method. Use any Iterable as parameter.
 
 ```javascript
-/**
- * @type {Deque}
- */
 const aDeque = Deque.from(['A', 'B', 'C', 'D'])
 ```
 
