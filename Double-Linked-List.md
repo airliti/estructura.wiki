@@ -22,7 +22,7 @@ const DoubleLinkedList = require('estructura/double-linked-list')
 const doubleLinkedList = new DoubleLinkedList()
 ```
 
-Or by using the static `.from()` method with an Iterable as parameter.
+Or by using the static `.from()` method with an `Iterable` as parameter.
 
 ```javascript
 const doubleLinkedList = DoubleLinkedList.from(['A', 'B', 'C', 'D'])
