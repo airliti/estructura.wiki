@@ -1,4 +1,4 @@
-Double Linked List.
+Double Linked List. Related to the [[Deque|Deque]].
 
 ```javascript
 const DoubleLinkedList = require('estructura/double-linked-list')
