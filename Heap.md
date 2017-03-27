@@ -85,7 +85,7 @@ Or use the static `.from()` method with an `Iterable` as parameter.
 const aHeap = Heap.from(['A', 'B', 'C', 'D'])
 ```
 
-It is also possible to pass a custom `Function` to the `.from()` method.
+It is also possible to pass a custom comparison `Function` to the `.from()` method.
 
 ```javascript
 const customComparator = (itemA, itemB) => {
