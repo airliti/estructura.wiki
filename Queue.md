@@ -4,6 +4,9 @@ Queue.
 const Queue = require('estructura/queue')
 ```
 
+* [Creating a new Queue](#constructor)
+* [Using a Queue](#using-an-queue)
+
 ### Constructor
 
 ```javascript
