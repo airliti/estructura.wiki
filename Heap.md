@@ -13,6 +13,8 @@ Heap. Related to the [Stable Heap](https://github.com/airliti/estructura/wiki/St
 
 ### Heap vs. Stable Heap
 
+A Stable Heap will attach an `insertNr` to each value you add by using the `.push()` method. If two values are equal based on the comparison `Function` they will be sorted based on time of arrival.
+
 ```javascript
 /**
  * Sort based on the .vehicleType value.
@@ -23,19 +25,19 @@ Heap. Related to the [Stable Heap](https://github.com/airliti/estructura/wiki/St
  * @return {Number}
  */
 const customComparator = function (itemA, itemB) {
-    if (itemA.vehicleType === 'MOTORCYCLE' && itemB.vehicleType === 'CAR') return -1
-    if (itemA.vehicleType === 'CAR' && itemB.vehicleType === 'MOTORCYCLE') return +1
+    if (itemA.vehicleType === 'M' && itemB.vehicleType === 'C') return -1
+    if (itemA.vehicleType === 'C' && itemB.vehicleType === 'M') return +1
 
     return 0
 }
 
 const aHeap = new Heap(customComparator) // new StableHeap(customComparator)
 
-aHeap.push({vehicleType: 'MOTORCYCLE', aValue: '1th Motorcycle'})
-aHeap.push({vehicleType: 'CAR', aValue: '1th Car'})
-aHeap.push({vehicleType: 'MOTORCYCLE', aValue: '3th Motorcycle'})
-aHeap.push({vehicleType: 'MOTORCYCLE', aValue: '4th Motorcycle'})
-aHeap.push({vehicleType: 'CAR', aValue: '2th Car'})
+aHeap.push({vehicleType: 'M', aValue: '1th Motorcycle'})
+aHeap.push({vehicleType: 'C', aValue: '1th Car'})
+aHeap.push({vehicleType: 'M', aValue: '3th Motorcycle'})
+aHeap.push({vehicleType: 'M', aValue: '4th Motorcycle'})
+aHeap.push({vehicleType: 'C', aValue: '2th Car'})
 
 aHeap.toArray().map(anObj => anObj.aValue).join(', ')
 ```
