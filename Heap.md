@@ -13,11 +13,9 @@ const MaxHeap = require('estructura/heap').MaxHeap
 
 ### Difference between a Heap and a Stable Heap
 
-3 queues. A car, truck and motorcycle queue. If the order within each queue does NOT matter, then the Heap will do fine. In the other case you should use the Stable Heap.
-
-```javascript
+```
 /**
- * Sort based on the .aPriority value.
+ * Sort based on the .vehicleType value.
  *
  * @param itemA
  * @param itemB
@@ -25,24 +23,28 @@ const MaxHeap = require('estructura/heap').MaxHeap
  * @return {Number}
  */
 const customComparator = function (itemA, itemB) {
-    if (itemA.aPriority > itemB.aPriority) return +1
-    if (itemA.aPriority < itemB.aPriority) return -1
+    if (itemA.vehicleType === 'MOTORCYCLE' && itemB.vehicleType === 'CAR') return -1
+    if (itemA.vehicleType === 'CAR' && itemB.vehicleType === 'MOTORCYCLE') return +1
 
     return 0
 }
 
 const aHeap = new Heap(customComparator)
 
-aHeap.push({aPriority: 0, aValue: 'High! Pushed 1th'})
-aHeap.push({aPriority: 2, aValue: 'Low.. Pushed 2th, I should be at the end.'})
-aHeap.push({aPriority: 0, aValue: 'High! Pushed 3th'})
-aHeap.push({aPriority: 0, aValue: 'High! Pushed 4th'})
+aHeap.push({vehicleType: 'MOTORCYCLE', aValue: '1th, a Motorcycle'})
+aHeap.push({vehicleType: 'CAR', aValue: '2th, a Car'})
+aHeap.push({vehicleType: 'MOTORCYCLE', aValue: '3th, a Motorcycle'})
+aHeap.push({vehicleType: 'MOTORCYCLE', aValue: '4th, a Motorcycle'})
 
 aHeap.toArray().map(anObj => anObj.aValue).join(', ')
->>> "High! Pushed 1th", "High! Pushed 4th", "High! Pushed 3th", "Low.. Pushed 2th, I should be at the end."
+>>> "1th, a Motorcycle", "4th, a Motorcycle", "3th, a Motorcycle", "2th, a Car"
 ```
 
-The Stable Heap on the other hand would output `"High! Pushed 1th", "High! Pushed 3th", "High! Pushed 4th", "Low.. Pushed 2th, I should be at the end."`.
+If you want a "fair" queue, you could use the Stable Heap.
+
+```
+>>> "1th, a Motorcycle", "3th, a Motorcycle", "4th, a Motorcycle", "2th, a Car"
+```
 
 ### Constructor
 
