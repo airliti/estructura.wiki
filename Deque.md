@@ -32,7 +32,7 @@ const aDeque = Deque.from(['A', 'B', 'C', 'D'])
 * [#.pop](#pop)
 * [#.shift](#shift)
 * [#.concat](#concat)
-* [#.toArray](#toArray)
+* [#.toArray](#toarray)
 
 #### #.size
 
