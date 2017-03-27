@@ -34,7 +34,7 @@ const aDeque = Deque.from(['A', 'B', 'C', 'D'])
 * [#.concat](#.concat)
 * [#.toArray](#.toArray)
 
-<a href="#.size">#.size</a>
+<a id="#.size">#.size</a>
 
 ```javascript
 const aDeque = new Deque()
@@ -43,7 +43,7 @@ aDeque.size
 >>> 0
 ```
 
-<a href="#.push"></a>#.push
+<a id="#.push">#.push</a>
 
 `O(1)`
 
