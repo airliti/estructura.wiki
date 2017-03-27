@@ -18,11 +18,11 @@ const aQueue = Queue.from(['A', 'B', 'C', 'D'])
 
 ### Using the Queue
 
-* [#.size](size)
-* [#.enqueue](enqueue)
-* [#.dequeue](dequeue)
-* [#.peek](peek)
-* [#.toArray](toarray)
+* [#.size](#size)
+* [#.enqueue](#enqueue)
+* [#.dequeue](#dequeue)
+* [#.peek](#peek)
+* [#.toArray](#toarray)
 
 #### #.size
 
