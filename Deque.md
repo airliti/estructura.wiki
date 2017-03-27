@@ -1,4 +1,4 @@
-Double-Ended Queue. Related to the [[Double Linked List|Double-Linked-List]].
+Deque or Double-Ended Queue. Related to the [[Double Linked List|Double-Linked-List]].
 
 ----
 
