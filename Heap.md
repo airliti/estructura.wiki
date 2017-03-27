@@ -13,7 +13,7 @@ Heap. Related to the [Stable Heap](https://github.com/airliti/estructura/wiki/St
 
 ### Heap vs. Stable Heap
 
-A Stable Heap will attach an `insertNr` to each value you add by using the `.push()` method. If two values are equal based on the comparison `Function` they will be sorted based on time of arrival.
+A Stable Heap will attach an `insertNr` to each value you add by using the `.push()` method. When a value is compared against another value and if they are equal? Then the `insertNr` will be used to ensure a First In First Out mechanism.
 
 ```javascript
 /**
