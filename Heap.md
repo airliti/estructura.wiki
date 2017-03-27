@@ -1,0 +1,1 @@
+Heap. Related to the [Stable Heap](https://github.com/airliti/estructura/wiki/Stable-Heap).
