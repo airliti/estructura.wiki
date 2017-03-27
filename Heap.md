@@ -31,10 +31,11 @@ const customComparator = function (itemA, itemB) {
 
 const aHeap = new Heap(customComparator) // new StableHeap(customComparator)
 
-aHeap.push({vehicleType: 'MOTORCYCLE', aValue: '1th, a Motorcycle'})
-aHeap.push({vehicleType: 'CAR', aValue: '2th, a Car'})
-aHeap.push({vehicleType: 'MOTORCYCLE', aValue: '3th, a Motorcycle'})
-aHeap.push({vehicleType: 'MOTORCYCLE', aValue: '4th, a Motorcycle'})
+aHeap.push({vehicleType: 'MOTORCYCLE', aValue: '1th Motorcycle'})
+aHeap.push({vehicleType: 'CAR', aValue: '1th Car'})
+aHeap.push({vehicleType: 'MOTORCYCLE', aValue: '3th Motorcycle'})
+aHeap.push({vehicleType: 'MOTORCYCLE', aValue: '4th Motorcycle'})
+aHeap.push({vehicleType: 'CAR', aValue: '2th Car'})
 
 aHeap.toArray().map(anObj => anObj.aValue).join(', ')
 ```
