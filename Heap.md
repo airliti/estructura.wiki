@@ -32,7 +32,7 @@ const customComparator = function (itemA, itemB) {
 }
 ```
 
-Now we have a Comparator Function that is going to prioritize the motorcycle queue. However, if within that queue the time of arrival is important, then you should definitely use the `StableHeap`. In the other case, the normal `Heap` will do fine. 
+Now we have a Comparator Function that is going to prioritize the motorcycle queue. However, if within that queue the time of arrival is important, then you should definitely use the `StableHeap`. Otherwise the `Heap` will do fine.
 
 ```javascript
 const aHeap = new Heap(customComparator) // new StableHeap(customComparator)
