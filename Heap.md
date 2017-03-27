@@ -13,8 +13,6 @@ Heap. Related to the [Stable Heap](https://github.com/airliti/estructura/wiki/St
 
 ### Heap vs. Stable Heap
 
-**Example:** If you went on vacation on a motorcycle and arrived at a toll booth, it would be awesome that you get prioritized in favor of the car queue.
-
 ```javascript
 /**
  * Sort based on the .vehicleType value.
@@ -30,11 +28,7 @@ const customComparator = function (itemA, itemB) {
 
     return 0
 }
-```
 
-Now we have a Comparator Function that is going to prioritize the motorcycle queue. However, if within that queue the time of arrival is important, then you should definitely use the `StableHeap`. Otherwise the `Heap` will do fine.
-
-```javascript
 const aHeap = new Heap(customComparator) // new StableHeap(customComparator)
 
 aHeap.push({vehicleType: 'MOTORCYCLE', aValue: '1th, a Motorcycle'})
