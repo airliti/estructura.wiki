@@ -18,4 +18,62 @@ const aQueue = Queue.from(['A', 'B', 'C', 'D'])
 
 ### Using the Queue
 
- 
+* [#.size](size)
+* [#.enqueue](enqueue)
+* [#.dequeue](dequeue)
+* [#.peek](peek)
+* [#.toArray](toarray)
+
+#### #.size
+
+```javascript
+const aQueue = new Queue()
+
+aQueue.size
+>>> 0
+```
+
+#### #.enqueue
+
+```javascript
+const aQueue = new Queue()
+
+aQueue.enqueue('A')
+```
+
+#### #.dequeue
+
+```javascript
+const aQueue = new Queue()
+aQueue.enqueue('A')
+aQueue.enqueue('B')
+
+aQueue.dequeue()
+>>> A
+```
+
+#### #.peek
+
+Retrieve the first item within the Queue without removing it.
+
+```javascript
+const aQueue = new Queue()
+aQueue.enqueue('A')
+aQueue.enqueue('B')
+
+aQueue.peek()
+>>> A
+```
+
+#### #.toArray
+
+```javascript
+const aQueue = new Queue()
+aQueue.enqueue('A')
+aQueue.enqueue('B')
+
+const toArray = aQueue.toArray()
+
+toArray[0]
+>>> A
+```
