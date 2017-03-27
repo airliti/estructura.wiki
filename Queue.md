@@ -2,11 +2,14 @@ Queue.
 
 ----
 
+* [Require](#require)
 * [Constructor](#constructor)
 * [Operation](#operation)
 * [Performance](#performance)
 
 ----
+
+### Require
 
 ```javascript
 const Queue = require('estructura/queue')
