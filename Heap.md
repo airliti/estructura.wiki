@@ -4,12 +4,16 @@ Heap. Related to the [Stable Heap](https://github.com/airliti/estructura/wiki/St
 
 * [Heap vs. Stable Heap](#heap-vs-stable-heap)
 * [Min Heap, Max Heap?](#min-heap-max-heap)
+
+* [Require](#require)
 * [Constructor](#constructor)
 * [Using the Heap](#using-the-heap)
 
 ----
 
 ### Heap vs. Stable Heap
+
+Example. Toll booth with a Car and Motorcycle lane. If the order of arrival doesn't matter, use the Heap. Otherwise you should use the Stable Heap.
 
 ```javascript
 /**
@@ -27,7 +31,7 @@ const customComparator = function (itemA, itemB) {
     return 0
 }
 
-const aHeap = new Heap(customComparator) // Or: new StableHeap(customComparator)
+const aHeap = new Heap(customComparator) // new StableHeap(customComparator)
 
 aHeap.push({vehicleType: 'MOTORCYCLE', aValue: '1th, a Motorcycle'})
 aHeap.push({vehicleType: 'CAR', aValue: '2th, a Car'})
@@ -51,14 +55,16 @@ Stable Heap
 
 ### Min Heap, Max Heap?
 
+By default a `Heap` is a `MinHeap` and the `MaxHeap` is a `Heap` where we swap `itemA` and `itemB` when using the Comparator Function.
+
+### Require
+
 ```javascript
 const Heap = require('estructura/heap')
 
 const MinHeap = require('estructura/heap').MinHeap
 const MaxHeap = require('estructura/heap').MaxHeap
 ```
-
-By default a `Heap` is a `MinHeap` and the `MaxHeap` is a `Heap` where we swap `itemA` and `itemB` when using the Comparator Function.
 
 ### Constructor
 
