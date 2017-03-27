@@ -53,7 +53,7 @@ Stable Heap
 
 ### Min Heap, Max Heap?
 
-By default a `Heap` is a `MinHeap` and the `MaxHeap` is a `Heap` where we swap `itemA` and `itemB` when using the Comparator Function.
+By default a `Heap` is a `MinHeap` and the `MaxHeap` is a `Heap` where we swap `itemA` and `itemB` when using the comparator function.
 
 ### Require
 
