@@ -7,18 +7,12 @@ const DoubleLinkedList = require('estructura/double-linked-list')
 ### Constructor
 
 ```javascript
-/**
- * @type {DoubleLinkedList}
- */
 const doubleLinkedList = new DoubleLinkedList()
 ```
 
 Or by using the static `.from()` method with an Iterable as parameter.
 
 ```javascript
-/**
- * @type {DoubleLinkedList}
- */
 const doubleLinkedList = DoubleLinkedList.from(['A', 'B', 'C', 'D'])
 ```
 
