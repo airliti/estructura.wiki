@@ -7,7 +7,7 @@ Heap. Related to the [Stable Heap](https://github.com/airliti/estructura/wiki/St
 
 * [Require](#require)
 * [Constructor](#constructor)
-* [Using the Heap](#using-the-heap)
+* [Operation](#operation)
 
 ----
 
@@ -76,7 +76,7 @@ Or use the static `.from()` method with an Iterable as parameter.
 const aHeap = Heap.from(['A', 'B', 'C', 'D'])
 ```
 
-### Using the Heap
+### Operation
 
 * [#.size](#size)
 * [#.push](#push)
