@@ -54,7 +54,7 @@ Stable Heap
 
 ### Min Heap, Max Heap?
 
-By default a `Heap` is a `MinHeap` and the `MaxHeap` is a `Heap` where we swap `itemA` and `itemB` when using the comparator function.
+By default a `Heap` is a `MinHeap`. The `MaxHeap` is essentially a reversed `MinHeap`. 
 
 ### Require
 
@@ -71,9 +71,27 @@ const MaxHeap = require('estructura/heap').MaxHeap
 const aHeap = new Heap()
 ```
 
-Or use the static `.from()` method with an Iterable as parameter.
+```javascript
+const customComparator = (itemA, itemB) => {
+    // -1, +1, 0
+}
+
+const aHeap = new Heap(customComparator)
+```
+
+Or use the static `.from()` method with an `Iterable` as parameter.
 
 ```javascript
+const aHeap = Heap.from(['A', 'B', 'C', 'D'])
+```
+
+It is also possible to pass a custom `Function` to `.from()` method.
+
+```javascript
+const customComparator = (itemA, itemB) => {
+    // +1, -1, 0
+}
+
 const aHeap = Heap.from(['A', 'B', 'C', 'D'])
 ```
 
