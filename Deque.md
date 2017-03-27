@@ -34,7 +34,7 @@ const aDeque = Deque.from(['A', 'B', 'C', 'D'])
 * [#.concat](#.concat)
 * [#.toArray](#.toArray)
 
-<a name="#.size"></a>#.size
+<a href="#.size"></a>#.size
 
 ```javascript
 const aDeque = new Deque()
