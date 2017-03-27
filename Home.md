@@ -6,4 +6,4 @@ Data Structures written in JavaScript.
 * [[Double Linked List|Double-Linked-List]]
 * [[Heap|Heap]]
 * [[Queue|Queue]]
-* [[Heap|Stable-Heap]]
+* [[Stable Heap|Stable-Heap]]
