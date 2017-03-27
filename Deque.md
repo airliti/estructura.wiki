@@ -1,4 +1,4 @@
-Double-Ended Queue.
+Double-Ended Queue. Related to the [[Double Linked List|Doube-Linked-List]]
 
 ```javascript
 const Deque = require('estructura/deque')
