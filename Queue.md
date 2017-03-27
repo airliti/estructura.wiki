@@ -3,7 +3,7 @@ Queue.
 ----
 
 * [Constructor](#constructor)
-* [Using the Queue](#using-the-queue)
+* [Operation](#operation)
 * [Performance](#performance)
 
 ----
@@ -24,7 +24,7 @@ Alternatively, use the `.from()` method with an Iterable as parameter.
 const aQueue = Queue.from(['A', 'B', 'C', 'D'])
 ```
 
-### Using the Queue
+### Operation
 
 * [#.size](#size)
 * [#.enqueue](#enqueue)
