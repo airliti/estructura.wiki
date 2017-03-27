@@ -26,13 +26,13 @@ const aDeque = Deque.from(['A', 'B', 'C', 'D'])
 
 ### Using the Deque
 
-* [#.size](#.size)
-* [#.push](#.push)
-* [#.unshift](#.unshift)
-* [#.pop](#.pop)
-* [#.shift](#.shift)
-* [#.concat](#.concat)
-* [#.toArray](#.toArray)
+* [#.size](.size)
+* [#.push](.push)
+* [#.unshift](.unshift)
+* [#.pop](.pop)
+* [#.shift](.shift)
+* [#.concat](.concat)
+* [#.toArray](.toArray)
 
 <a href="#.size"></a>#.size
 
@@ -43,7 +43,7 @@ aDeque.size
 >>> 0
 ```
 
-#.push
+<a href="#.push"></a>#.push
 
 `O(1)`
 
