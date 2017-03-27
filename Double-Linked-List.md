@@ -1,5 +1,15 @@
 Double Linked List. Related to the [[Deque|Deque]].
 
+----
+
+* [Require](#require)
+* [Constructor](#constructor)
+* [Operation](#operation)
+
+----
+
+### Require
+
 ```javascript
 const DoubleLinkedList = require('estructura/double-linked-list')
 ```
@@ -16,7 +26,7 @@ Or by using the static `.from()` method with an Iterable as parameter.
 const doubleLinkedList = DoubleLinkedList.from(['A', 'B', 'C', 'D'])
 ```
 
-### Using the Double Linked List
+### Operation
 
 * [#.size](#size)
 * [#.push](#push)
