@@ -1,4 +1,4 @@
-Deque or Double-Ended Queue. Related to the [[Double Linked List|Double-Linked-List]].
+Deque or Double-Ended Queue. Related to the [[Double Linked List|Double-Linked-List]]. A variant of the normal [Queue](https://github.com/airliti/estructura/wiki/Queue).
 
 ----
 
