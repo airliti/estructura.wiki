@@ -3,7 +3,9 @@ Double Linked List. Related to the [[Deque|Deque]].
 ----
 
 * [Require](#require)
+
 * [Constructor](#constructor)
+
 * [Operation](#operation)
 
 ----
