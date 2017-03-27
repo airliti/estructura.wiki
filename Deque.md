@@ -15,7 +15,7 @@ const Deque = require('estructura/deque')
 const aDeque = new Deque()
 ```
 
-Or by using the static `.from()` method. Use an Iterable as parameter.
+Or by using the static `.from()` method. Use any Iterable as parameter.
 
 ```javascript
 /**
