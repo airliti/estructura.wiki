@@ -24,7 +24,7 @@ const Queue = require('estructura/queue')
 const aQueue = new Queue()
 ```
 
-Alternatively, use the `.from()` method with an Iterable as parameter.
+Alternatively, use the `.from()` method with an `Iterable` as parameter.
 
 ```javascript
 const aQueue = Queue.from(['A', 'B', 'C', 'D'])
