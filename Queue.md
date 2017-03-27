@@ -5,7 +5,8 @@ const Queue = require('estructura/queue')
 ```
 
 * [Creating a new Queue](#constructor)
-* [Using a Queue](#using-an-queue)
+* [Using the Queue](#using-the-queue)
+* [Performance](#performance)
 
 ### Constructor
 
@@ -80,3 +81,7 @@ const toArray = aQueue.toArray()
 toArray[0]
 >>> A
 ```
+
+### Performance
+
+Soon.
