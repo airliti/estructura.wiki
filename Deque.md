@@ -8,6 +8,8 @@ Double-Ended Queue. Related to the [[Double Linked List|Double-Linked-List]].
 
 * [Operation](#operation)
 
+* [Performance](#performance)
+
 ----
 
 ### Require
