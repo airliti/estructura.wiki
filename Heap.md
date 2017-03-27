@@ -13,6 +13,8 @@ const MaxHeap = require('estructura/heap').MaxHeap
 
 ### Difference between a Heap and a Stable Heap
 
+3 queues. A car, truck and motorcycle queue. If the order within each queue does NOT matter, then the Heap will do fine. In the other case you should use the Stable Heap.
+
 ```javascript
 /**
  * Sort based on the .aPriority value.
@@ -30,6 +32,7 @@ const customComparator = function (itemA, itemB) {
 }
 
 const aHeap = new Heap(customComparator)
+
 aHeap.push({aPriority: 0, aValue: 'High! Pushed 1th'})
 aHeap.push({aPriority: 2, aValue: 'Low.. Pushed 2th, I should be at the end.'})
 aHeap.push({aPriority: 0, aValue: 'High! Pushed 3th'})
