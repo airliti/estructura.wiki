@@ -24,9 +24,17 @@ Or by using the static `.from()` method. Use any Iterable as parameter.
 const aDeque = Deque.from(['A', 'B', 'C', 'D'])
 ```
 
-### Operation
+### Using the Deque
 
-#.size
+* [#.size](#.size)
+* [#.push](#.push)
+* [#.unshift](#.unshift)
+* [#.pop](#.pop)
+* [#.shift](#.shift)
+* [#.concat](#.concat)
+* [#.toArray](#.toArray)
+
+<a name="#.size"></a>#.size
 
 ```javascript
 const aDeque = new Deque()
@@ -87,7 +95,29 @@ aDeque.pop()
 
 #.concat
 
-...
+```javascript
+const aDeque = new Deque()
+aDeque.push('A')
+aDeque.push('B')
+
+const concatenatedDeque = aDeque.concat(['C', 'D'], ['E', 'F'])
+
+concatednatedDeque.pop()
+>>> F
+```
+
+#.toArray
+
+```javascript
+const aDeque = new Deque()
+aDeque.push('A')
+aDeque.push('B')
+
+const toArray = aDeque.toArray()
+
+toArray[0]
+>>> A
+```
 
 ### Performance
 
