@@ -13,7 +13,7 @@ const MaxHeap = require('estructura/heap').MaxHeap
 
 ### Difference between a Heap and a Stable Heap
 
-```
+```javascript
 /**
  * Sort based on the .vehicleType value.
  *
@@ -29,7 +29,7 @@ const customComparator = function (itemA, itemB) {
     return 0
 }
 
-const aHeap = new Heap(customComparator)
+const aHeap = new Heap(customComparator) // Or: new StableHeap(customComparator)
 
 aHeap.push({vehicleType: 'MOTORCYCLE', aValue: '1th, a Motorcycle'})
 aHeap.push({vehicleType: 'CAR', aValue: '2th, a Car'})
@@ -37,10 +37,15 @@ aHeap.push({vehicleType: 'MOTORCYCLE', aValue: '3th, a Motorcycle'})
 aHeap.push({vehicleType: 'MOTORCYCLE', aValue: '4th, a Motorcycle'})
 
 aHeap.toArray().map(anObj => anObj.aValue).join(', ')
+```
+
+Heap
+
+```
 >>> "1th, a Motorcycle", "4th, a Motorcycle", "3th, a Motorcycle", "2th, a Car"
 ```
 
-If you want a "fair" queue, you could use the Stable Heap.
+Stable Heap
 
 ```
 >>> "1th, a Motorcycle", "3th, a Motorcycle", "4th, a Motorcycle", "2th, a Car"
