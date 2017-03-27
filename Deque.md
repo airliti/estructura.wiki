@@ -127,4 +127,4 @@ toArray[0]
 
 ### Performance
 
-Dependent on your Use Case, either the Deque or the Double Linked List will be faster.
+Dependent on your use case, either the Deque or the Double Linked List will be faster.
