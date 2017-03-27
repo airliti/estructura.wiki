@@ -42,13 +42,13 @@ aHeap.toArray().map(anObj => anObj.aValue).join(', ')
 Heap
 
 ```
->>> "1th, a Motorcycle", "4th, a Motorcycle", "3th, a Motorcycle", "2th, a Car"
+>>> "1th Motorcycle", "4th Motorcycle", "3th Motorcycle", "1th Car", "2th Car"
 ```
 
 Stable Heap
 
 ```
->>> "1th, a Motorcycle", "3th, a Motorcycle", "4th, a Motorcycle", "2th, a Car"
+>>> "1th Motorcycle", "3th Motorcycle", "4th Motorcycle", "1th Car", "2th Car"
 ```
 
 ### Min Heap, Max Heap?
