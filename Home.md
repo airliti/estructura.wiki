@@ -1,8 +1,4 @@
-# Estructura Wiki
-
-Data Structures written in JavaScript.
-
-* [[Deque|Deque]]
+* [[Deque or Double-Ended Queue|Deque]]
 * [[Double Linked List|Double-Linked-List]]
 * [[Heap|Heap]]
 * [[Queue|Queue]]
