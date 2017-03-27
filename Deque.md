@@ -26,15 +26,15 @@ const aDeque = Deque.from(['A', 'B', 'C', 'D'])
 
 ### Using the Deque
 
-* [#.size](#.size)
-* [#.push](#.push)
-* [#.unshift](#.unshift)
-* [#.pop](#.pop)
-* [#.shift](#.shift)
-* [#.concat](#.concat)
-* [#.toArray](#.toArray)
+* [#.size](#size)
+* [#.push](#push)
+* [#.unshift](#unshift)
+* [#.pop](#pop)
+* [#.shift](#shift)
+* [#.concat](#concat)
+* [#.toArray](#toArray)
 
-<a id="#.size">#.size</a>
+#### #.size
 
 ```javascript
 const aDeque = new Deque()
@@ -43,7 +43,7 @@ aDeque.size
 >>> 0
 ```
 
-<a id="#.push">#.push</a>
+#### #.push
 
 `O(1)`
 
@@ -53,7 +53,7 @@ const aDeque = new Deque()
 aDeque.push('A')
 ```
 
-#.unshift
+#### #.unshift
 
 `O(1)`
 
@@ -63,7 +63,7 @@ const aDeque = new Deque()
 aDeque.unshift('A')
 ```
 
-#.shift
+#### #.shift
 
 Maximum of `O(n / 2)`
 
@@ -78,7 +78,7 @@ aDeque.shift()
 >>> A
 ```
 
-#.pop
+#### #.pop
 
 Maximum of `O(n / 2)`
 
@@ -93,7 +93,7 @@ aDeque.pop()
 >>> B
 ```
 
-#.concat
+#### #.concat
 
 ```javascript
 const aDeque = new Deque()
@@ -106,7 +106,7 @@ concatednatedDeque.pop()
 >>> F
 ```
 
-#.toArray
+#### #.toArray
 
 ```javascript
 const aDeque = new Deque()
