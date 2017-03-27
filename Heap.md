@@ -13,7 +13,7 @@ Heap. Related to the [Stable Heap](https://github.com/airliti/estructura/wiki/St
 
 ### Heap vs. Stable Heap
 
-**Example:** Toll booth. If a person on a motorcycle is waiting, he or she should be prioritized. If within the motorcycle queue the order doesn't matter, the `Heap` will do fine. However, if you want to be fair within each queue based on time of arrival, you should use the `StableHeap`.
+**Example:** Toll booth. There is a separate car and motorcycle queue. If a person on a motorcycle is waiting, he or she should be prioritized. If within the motorcycle queue the order doesn't matter, the `Heap` will do fine. However, if you want to be fair within each queue based on time of arrival, you should use the `StableHeap`.
 
 ```javascript
 /**
