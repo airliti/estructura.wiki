@@ -1,3 +1,1 @@
-Stable Heap.
-
-@see [Heap](https://github.com/airliti/estructura/wiki/Heap)
+Stable Heap. Please use the [Heap](https://github.com/airliti/estructura/wiki/Heap) as reference.
