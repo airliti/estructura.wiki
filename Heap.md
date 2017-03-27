@@ -13,7 +13,7 @@ Heap. Related to the [Stable Heap](https://github.com/airliti/estructura/wiki/St
 
 ### Heap vs. Stable Heap
 
-Example. Toll booth with a Car and Motorcycle lane. If the order of arrival doesn't matter, use the Heap. Otherwise you should use the Stable Heap.
+Example. Toll booth with a car and motorcycle lane. If the order of arrival doesn't matter, use the Heap. Otherwise you should use the Stable Heap.
 
 ```javascript
 /**
