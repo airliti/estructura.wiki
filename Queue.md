@@ -94,4 +94,4 @@ toArray[0]
 
 ### Performance
 
-Dependent on your Use Case, the [Double Linked List](https://github.com/airliti/estructura/wiki/Double-Linked-List) may be a good alternative for the Queue. Use `.push()` and `.shift()` instead of `.enqueue()` and `.dequeue()`. However, normally the Queue should yield a better performance. And for small Queues a normal Array could do the trick.
+Dependent on your use case, the [Double Linked List](https://github.com/airliti/estructura/wiki/Double-Linked-List) may be a good alternative for the Queue. Use `.push()` and `.shift()` instead of `.enqueue()` and `.dequeue()`. However, normally the Queue should yield a better performance. And for small Queues a normal Array could do the trick.
