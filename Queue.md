@@ -1,8 +1,12 @@
 Queue.
 
-* [Creating a new Queue](#constructor)
+----
+
+* [Constructor](#constructor)
 * [Using the Queue](#using-the-queue)
 * [Performance](#performance)
+
+----
 
 ```javascript
 const Queue = require('estructura/queue')
