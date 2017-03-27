@@ -1,6 +1,7 @@
 Heap. Related to the [Stable Heap](https://github.com/airliti/estructura/wiki/Stable-Heap).
 
 * [Difference between a Heap and a Stable Heap](#difference-between-a-heap-and-a-stable-heap)
+* [Choose a Heap](#choose-a-heap)
 * [Creating a Heap](#constructor)
 * [Using the Heap](#using-the-heap)
 
@@ -44,7 +45,7 @@ Stable Heap
 >>> "1th, a Motorcycle", "3th, a Motorcycle", "4th, a Motorcycle", "2th, a Car"
 ```
 
-### Constructor
+### Choose a Heap
 
 ```javascript
 const Heap = require('estructura/heap')
@@ -52,6 +53,10 @@ const Heap = require('estructura/heap')
 const MinHeap = require('estructura/heap').MinHeap
 const MaxHeap = require('estructura/heap').MaxHeap
 ```
+
+By default a `Heap` is a `MinHeap` and the `MaxHeap` is a `Heap` where we swap `itemA` and `itemB` when using the Comparator Function.
+
+### Constructor
 
 ```javascript
 const aHeap = new Heap()
