@@ -1,1 +1,3 @@
-Stable Heap. Information about the Interface to interact with the Stable Heap is found via [Heap](https://github.com/airliti/estructura/wiki/Heap). 
+Stable Heap.
+
+@see [Heap](https://github.com/airliti/estructura/wiki/Heap)
