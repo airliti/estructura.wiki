@@ -4,13 +4,6 @@ Heap. Related to the [Stable Heap](https://github.com/airliti/estructura/wiki/St
 * [Creating a Heap](#constructor)
 * [Using the Heap](#using-the-heap)
 
-```javascript
-const Heap = require('estructura/heap')
-
-const MinHeap = require('estructura/heap').MinHeap
-const MaxHeap = require('estructura/heap').MaxHeap
-```
-
 ### Difference between a Heap and a Stable Heap
 
 ```javascript
@@ -52,6 +45,13 @@ Stable Heap
 ```
 
 ### Constructor
+
+```javascript
+const Heap = require('estructura/heap')
+
+const MinHeap = require('estructura/heap').MinHeap
+const MaxHeap = require('estructura/heap').MaxHeap
+```
 
 ```javascript
 const aHeap = new Heap()
