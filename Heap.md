@@ -36,7 +36,7 @@ aHeap.push({aPriority: 0, aValue: 'High! Pushed 3th'})
 aHeap.push({aPriority: 0, aValue: 'High! Pushed 4th'})
 
 aHeap.toArray().map(anObj => anObj.aValue).join(', ')
->>> "High! Pushed 1th", "High! Pushed 4th", "High! Pushed 3th", "Low.. Pushed 2th", I should be at the end."
+>>> "High! Pushed 1th", "High! Pushed 4th", "High! Pushed 3th", "Low.. Pushed 2th, I should be at the end."
 ```
 
 The Stable Heap on the other hand would output `"High! Pushed 1th", "High! Pushed 3th", "High! Pushed 4th", "Low.. Pushed 2th, I should be at the end."`.
