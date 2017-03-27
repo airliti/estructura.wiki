@@ -1,5 +1,17 @@
 Double-Ended Queue. Related to the [[Double Linked List|Double-Linked-List]].
 
+----
+
+* [Require](#require)
+
+* [Constructor](#constructor)
+
+* [Operation](#operation)
+
+----
+
+### Require
+
 ```javascript
 const Deque = require('estructura/deque')
 ```
@@ -16,7 +28,7 @@ Or by using the static `.from()` method. Use any Iterable as parameter.
 const aDeque = Deque.from(['A', 'B', 'C', 'D'])
 ```
 
-### Using the Deque
+### Operation
 
 * [#.size](#size)
 * [#.push](#push)
