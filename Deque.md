@@ -1,5 +1,3 @@
-## Deque
-
 Double-Ended Queue.
 
 ```javascript
