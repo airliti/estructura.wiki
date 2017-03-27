@@ -1,11 +1,15 @@
 Heap. Related to the [Stable Heap](https://github.com/airliti/estructura/wiki/Stable-Heap).
 
-* [Difference between a Heap and a Stable Heap](#difference-between-a-heap-and-a-stable-heap)
-* [Choose a Heap](#choose-a-heap)
-* [Creating a Heap](#constructor)
+----
+
+* [Heap vs. Stable Heap](#heap-vs-stable-heap)
+* [Min Heap, Max Heap?](#min-heap-max-heap)
+* [Constructor](#constructor)
 * [Using the Heap](#using-the-heap)
 
-### Difference between a Heap and a Stable Heap
+----
+
+### Heap vs. Stable Heap
 
 ```javascript
 /**
@@ -45,7 +49,7 @@ Stable Heap
 >>> "1th, a Motorcycle", "3th, a Motorcycle", "4th, a Motorcycle", "2th, a Car"
 ```
 
-### Choose a Heap
+### Min Heap, Max Heap?
 
 ```javascript
 const Heap = require('estructura/heap')
