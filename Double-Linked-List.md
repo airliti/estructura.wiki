@@ -90,11 +90,11 @@ doubleLinkedList.pop()
 #### #.concat
 
 ```javascript
-const doubleLinkedList = new Deque()
+const doubleLinkedList = new DoubleLinkedList()
 doubleLinkedList.push('A')
 doubleLinkedList.push('B')
 
-const concatenatedDoubleLinkedList = aDeque.concat(['C', 'D'], ['E', 'F'])
+const concatenatedDoubleLinkedList = doubleLinkedList.concat(['C', 'D'], ['E', 'F'])
 
 concatenatedDoubleLinkedList.pop()
 >>> F
@@ -103,7 +103,7 @@ concatenatedDoubleLinkedList.pop()
 #### #.toArray
 
 ```javascript
-const doubleLinkedList = new Deque()
+const doubleLinkedList = new DoubleLinkedList()
 doubleLinkedList.push('A')
 doubleLinkedList.push('B')
 
