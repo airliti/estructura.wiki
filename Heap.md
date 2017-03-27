@@ -71,6 +71,8 @@ const MaxHeap = require('estructura/heap').MaxHeap
 const aHeap = new Heap()
 ```
 
+Or with a custom comparison `Function`.
+
 ```javascript
 const customComparator = (itemA, itemB) => {
     // -1, +1, 0
