@@ -104,6 +104,7 @@ const aHeap = Heap.from(['A', 'B', 'C', 'D'], customComparator)
 * [#.size](#size)
 * [#.push](#push)
 * [#.pop](#pop)
+* [#.peek](#peek)
 * [#.concat](#concat)
 * [#.toArray](#toarray)
 
@@ -136,6 +137,19 @@ aHeap.push('A')
 aHeap.push('B')
 
 aHeap.pop()
+>>> A
+```
+
+#### #.peek
+
+`O(1)`
+
+```javascript
+const aHeap = new Heap()
+aHeap.push('A')
+aHeap.push('B')
+
+aHeap.peek()
 >>> A
 ```
 
