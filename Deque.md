@@ -116,6 +116,8 @@ aDeque.peek()
 
 #### #.peekBack
 
+If only 1 item is available within the Double-Ended Queue, the `.peekBack()` will be transformed into an alias for `.peek()`.
+
 `O(1)`
 
 ```javascript
