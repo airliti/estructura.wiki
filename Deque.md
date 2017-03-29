@@ -37,6 +37,8 @@ const aDeque = Deque.from(['A', 'B', 'C', 'D'])
 * [#.unshift](#unshift)
 * [#.pop](#pop)
 * [#.shift](#shift)
+* [#.peek](#peek)
+* [#.peekBack](#peekback)
 * [#.concat](#concat)
 * [#.toArray](#toarray)
 
@@ -96,6 +98,32 @@ aDeque.push('A')
 aDeque.push('B')
 
 aDeque.pop()
+>>> B
+```
+
+#### #.peek
+
+`O(1)`
+
+```
+const aDeque = new Deque()
+aDeque.push('A')
+aDeque.push('B')
+
+aDeque.peek()
+>>> A
+```
+
+#### #.peekBack
+
+`O(1)`
+
+```
+const aDeque = new Deque()
+aDeque.push('A')
+aDeque.push('B')
+
+aDeque.peekBack()
 >>> B
 ```
 
