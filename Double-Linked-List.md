@@ -102,6 +102,7 @@ doubleLinkedList.pop()
 ```javascript
 const doubleLinkedList = new DoubleLinkedList()
 doubleLinkedList.push('A')
+doubleLinkedList.push('B')
 
 doubleLinkedList.peek()
 >>> A
@@ -116,9 +117,10 @@ Will return the last item within a Double Linked List. If only 1 item is present
 ```javascript
 const doubleLinkedList = new DoubleLinkedList()
 doubleLinkedList.push('A')
+doubleLinkedList.push('B')
 
 doubleLinkedList.peekBack()
->>> A
+>>> B
 ```
 
 #### #.concat
