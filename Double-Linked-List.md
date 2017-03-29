@@ -109,7 +109,7 @@ doubleLinkedList.peek()
 
 #### #.peekBack
 
-Will return the last item within a Double Linked List. If only 1 item is present, it becomes an alias for `.peek()`.
+Will return the last item within a Double Linked List. If only 1 item is present, then it will become an alias for `.peek()`.
 
 `O(1)`
 
