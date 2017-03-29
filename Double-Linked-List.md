@@ -35,6 +35,8 @@ const doubleLinkedList = DoubleLinkedList.from(['A', 'B', 'C', 'D'])
 * [#.unshift](#unshift)
 * [#.pop](#pop)
 * [#.shift](#shift)
+* [#.peek](#peek)
+* [#.peekBack](#peekBack)
 * [#.concat](#concat)
 * [#.toArray](#toarray)
 
@@ -91,6 +93,32 @@ doubleLinkedList.push('B')
 
 doubleLinkedList.pop()
 >>> B
+```
+
+#### #.peek
+
+`O(1)`
+
+```javascript
+const doubleLinkedList = new DoubleLinkedList()
+doubleLinkedList.push('A')
+
+doubleLinkedList.peek()
+>>> A
+```
+
+#### #.peekBack
+
+Will return the last item within a Double Linked List. If only 1 item is present, it becomes an alias for `.peek()`.
+
+`O(1)`
+
+```javascript
+const doubleLinkedList = new DoubleLinkedList()
+doubleLinkedList.push('A')
+
+doubleLinkedList.peekBack()
+>>> A
 ```
 
 #### #.concat
