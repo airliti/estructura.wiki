@@ -105,7 +105,7 @@ aDeque.pop()
 
 `O(1)`
 
-```
+```javascript
 const aDeque = new Deque()
 aDeque.push('A')
 aDeque.push('B')
@@ -118,7 +118,7 @@ aDeque.peek()
 
 `O(1)`
 
-```
+```javascript
 const aDeque = new Deque()
 aDeque.push('A')
 aDeque.push('B')
