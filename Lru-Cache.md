@@ -19,7 +19,14 @@ const LruCache = require('estructura/lru-cache')
 ### Constructor
 
 ```javascript
-const lruCache = new LruCache()
+/**
+ * @constructor
+ * 
+ * @param {Number} maxSize
+ * @param {Number} maxAge
+ *    Infinity by default. Or use a number specifying the maximum age in Milliseconds.
+ */
+const lruCache = new LruCache(maxSize: Number, maxAge: Number)
 ```
 
 ### Operation
@@ -53,7 +60,7 @@ lruCache.set('A', 'I am A.')
 
 `O(1)`
 
-Check whether a specific Key is defined within the Cache.
+Check whether a specific key is defined within the Cache.
 
 ```javascript
 const lruCache = new LruCache()
