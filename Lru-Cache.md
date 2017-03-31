@@ -60,8 +60,6 @@ lruCache.set('A', 'I am A.')
 
 `O(1)`
 
-Check whether a specific key is defined within the Cache.
-
 ```javascript
 const lruCache = new LruCache()
 lruCache.set('A', 'I am A.')
