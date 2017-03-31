@@ -1,4 +1,4 @@
-Lease Recently Used Cache.
+Least Recently Used Cache.
 
 ----
 
