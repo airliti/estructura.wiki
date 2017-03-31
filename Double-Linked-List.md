@@ -37,7 +37,6 @@ const doubleLinkedList = DoubleLinkedList.from(['A', 'B', 'C', 'D'])
 * [#.shift](#shift)
 * [#.peek](#peek)
 * [#.peekBack](#peekback)
-* [#.concat](#concat)
 * [#.toArray](#toarray)
 
 #### #.size
@@ -121,19 +120,6 @@ doubleLinkedList.push('B')
 
 doubleLinkedList.peekBack()
 >>> B
-```
-
-#### #.concat
-
-```javascript
-const doubleLinkedList = new DoubleLinkedList()
-doubleLinkedList.push('A')
-doubleLinkedList.push('B')
-
-const concatenatedDoubleLinkedList = doubleLinkedList.concat(['C', 'D'], ['E', 'F'])
-
-concatenatedDoubleLinkedList.pop()
->>> F
 ```
 
 #### #.toArray
