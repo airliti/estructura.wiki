@@ -45,7 +45,7 @@ lruCache.size
 ```javascript
 const lruCache = new LruCache()
 
-lruCache.set('.A', 'I am A.')
+lruCache.set('A', 'I am A.')
 ```
 
 #### #.get
@@ -54,9 +54,9 @@ lruCache.set('.A', 'I am A.')
 
 ```javascript
 const lruCache = new LruCache()
-lruCache.set('.A', 'I am A.')
+lruCache.set('A', 'I am A.')
 
-aDeque.get('.A')
+aDeque.get('A')
 >>> I am A.
 ```
 
@@ -66,7 +66,7 @@ aDeque.get('.A')
 
 ```javascript
 const lruCache = new LruCache()
-lruCache.set('.A', 'I am A.')
+lruCache.set('A', 'I am A.')
 
-aDeque.delete('.A')
+aDeque.delete('A')
 ```
