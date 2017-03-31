@@ -23,8 +23,7 @@ const LruCache = require('estructura/lru-cache')
  * @constructor
  * 
  * @param {Number} maxSize
- * @param {Number} maxAge
- *    Infinity by default. Or use a number specifying the maximum age in Milliseconds.
+ * @param {Number} maxAge Milliseconds. By default set to Infinity.
  */
 const lruCache = new LruCache(maxSize: Number, maxAge: Number)
 ```
