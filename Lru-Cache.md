@@ -26,6 +26,7 @@ const lruCache = new LruCache()
 
 * [#.size](#size)
 * [#.set](#set)
+* [#.has](#has)
 * [#.get](#get)
 * [#.delete](#delete)
 
@@ -46,6 +47,20 @@ lruCache.size
 const lruCache = new LruCache()
 
 lruCache.set('A', 'I am A.')
+```
+
+#### #.has
+
+`O(1)`
+
+Check whether a specific Key is defined within the Cache.
+
+```javascript
+const lruCache = new LruCache()
+lruCache.set('A', 'I am A.')
+
+lruCache.has('A')
+>>> true
 ```
 
 #### #.get
