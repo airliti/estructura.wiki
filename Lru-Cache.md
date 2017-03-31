@@ -1,0 +1,72 @@
+Lease Recently Used Cache.
+
+----
+
+* [Require](#require)
+
+* [Constructor](#constructor)
+
+* [Operation](#operation)
+
+----
+
+### Require
+
+```javascript
+const LruCache = require('estructura/lru-cache')
+```
+
+### Constructor
+
+```javascript
+const lruCache = new LruCache()
+```
+
+### Operation
+
+* [#.size](#size)
+* [#.set](#set)
+* [#.get](#get)
+* [#.delete](#delete)
+
+#### #.size
+
+```javascript
+const lruCache = new LruCache()
+
+lruCache.size
+>>> 0
+```
+
+#### #.set
+
+`O(1)`
+
+```javascript
+const lruCache = new LruCache()
+
+lruCache.set('.A', 'I am A.')
+```
+
+#### #.get
+
+`O(1)`
+
+```javascript
+const lruCache = new LruCache()
+lruCache.set('.A', 'I am A.')
+
+aDeque.get('.A')
+>>> I am A.
+```
+
+#### #.delete
+
+`O(1)`
+
+```javascript
+const lruCache = new LruCache()
+lruCache.set('.A', 'I am A.')
+
+aDeque.delete('.A')
+```
