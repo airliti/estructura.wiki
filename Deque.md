@@ -39,7 +39,6 @@ const aDeque = Deque.from(['A', 'B', 'C', 'D'])
 * [#.shift](#shift)
 * [#.peek](#peek)
 * [#.peekBack](#peekback)
-* [#.concat](#concat)
 * [#.toArray](#toarray)
 
 #### #.size
@@ -127,19 +126,6 @@ aDeque.push('B')
 
 aDeque.peekBack()
 >>> B
-```
-
-#### #.concat
-
-```javascript
-const aDeque = new Deque()
-aDeque.push('A')
-aDeque.push('B')
-
-const concatenatedDeque = aDeque.concat(['C', 'D'], ['E', 'F'])
-
-concatednatedDeque.pop()
->>> F
 ```
 
 #### #.toArray
