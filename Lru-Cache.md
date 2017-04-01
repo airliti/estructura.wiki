@@ -31,9 +31,9 @@ const lruCache = new LruCache(maxSize: Number, maxAge: Number)
 ### Operation
 
 * [#.size](#size)
+* [#.get](#get)
 * [#.set](#set)
 * [#.has](#has)
-* [#.get](#get)
 * [#.delete](#delete)
 
 #### #.size
@@ -43,6 +43,18 @@ const lruCache = new LruCache()
 
 lruCache.size
 >>> 0
+```
+
+#### #.get
+
+`O(1)`
+
+```javascript
+const lruCache = new LruCache()
+lruCache.set('A', 'I am A.')
+
+aDeque.get('A')
+>>> I am A.
 ```
 
 #### #.set
@@ -65,18 +77,6 @@ lruCache.set('A', 'I am A.')
 
 lruCache.has('A')
 >>> true
-```
-
-#### #.get
-
-`O(1)`
-
-```javascript
-const lruCache = new LruCache()
-lruCache.set('A', 'I am A.')
-
-aDeque.get('A')
->>> I am A.
 ```
 
 #### #.delete
