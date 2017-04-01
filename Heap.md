@@ -56,7 +56,7 @@ Stable Heap
 
 ### Min Heap, Max Heap?
 
-By default a `Heap` is a `MinHeap`. Equal to ASC within a Database environment.
+By default a `Heap` is a `MinHeap`. Each item within the Heap is sorted in an ascending fashion.
 
 ```javascript
 /**
@@ -73,7 +73,7 @@ const defaultComparator = (itemA, itemB) => {
 }
 ```
 
-The `MaxHeap` is using the `negatedComparator` by default. Compare is with DESC in a Database environment.
+The `MaxHeap` is using the `negatedComparator` by default. When the `.push` method is used, the item added will be sorted in a descending manner.
 
 ```javascript
 /**
