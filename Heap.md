@@ -56,7 +56,38 @@ Stable Heap
 
 ### Min Heap, Max Heap?
 
-By default a `Heap` is a `MinHeap`. The default comparator `Function` will do a simple `>` and `<` or `===` check and return `+1`, `-1` or `0`. The `MaxHeap` is essentially a reversed `MinHeap`. It used the default comparison `Function` but will transform the output with by adding `-` symbol.
+By default a `Heap` is a `MinHeap`.
+
+```javascript
+/**
+ * A default Comparator.
+ *
+ * @param {*} itemA
+ * @param {*} itemB
+ *
+ * @return {Number}
+ */
+const defaultComparator = (itemA, itemB) => {
+    if (itemA > itemB) return +1
+    if (itemA < itemB) return -1
+
+    return 0
+}
+```
+
+The `MaxHeap` uses the same `defaultComparator`, but will reverse the output.
+
+```javascript
+/**
+ * Negate the result from the default Comparator.
+ *
+ * @param {*} itemA
+ * @param {*} itemB
+ *
+ * @return {Number}
+ */
+const negatedComparator = (itemA, itemB) => -defaultComparator(itemA, itemB)
+```
 
 ### Require
 
