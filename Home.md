@@ -6,6 +6,8 @@
 
 * [[Heap|Heap]]
 
+* [[Lru Cache|Lru-Cache]]
+
 * [[Queue|Queue]]
 
 * [[Stable Heap|Stable-Heap]]
