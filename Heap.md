@@ -56,7 +56,7 @@ Stable Heap
 
 ### Min Heap, Max Heap?
 
-By default a `Heap` is a `MinHeap`. The `MaxHeap` is essentially a reversed `MinHeap`. 
+By default a `Heap` is a `MinHeap`. The default comparator `Function` will do a simple `>` and `<` or `===` check and return `+1`, `-1` or `0`. The `MaxHeap` is essentially a reversed `MinHeap`. It used the default comparison `Function` but will transform the output with by adding `-` symbol.
 
 ### Require
 
