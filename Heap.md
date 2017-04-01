@@ -54,7 +54,7 @@ Stable Heap
 >>> "1th Motorcycle", "3th Motorcycle", "4th Motorcycle", "1th Car", "2th Car"
 ```
 
-### Min Heap, Max Heap?
+### Min Heap, Max Heap? <sub><sup>Take a look at the [Require](#require) section to see how to include a `MinHeap` or `MaxHeap` within your project.</sup></sub>
 
 By default a `Heap` is a `MinHeap`. Each item within the Heap is sorted in an ascending fashion.
 
@@ -73,7 +73,7 @@ const defaultComparator = (itemA, itemB) => {
 }
 ```
 
-The `MaxHeap` is using the `negatedComparator` by default. When the `.push` method is used, the item added will be sorted in a descending manner.
+The `MaxHeap` is using the `negatedComparator` by default. When the `.push` method is used, the item you've added will be sorted in a descending manner.
 
 ```javascript
 /**
