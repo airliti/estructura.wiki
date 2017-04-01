@@ -44,13 +44,13 @@ aHeap.toArray().map(anObj => anObj.aValue).join(', ')
 
 Heap
 
-```
+```javascript
 >>> "1th Motorcycle", "4th Motorcycle", "3th Motorcycle", "1th Car", "2th Car"
 ```
 
 Stable Heap
 
-```
+```javascript
 >>> "1th Motorcycle", "3th Motorcycle", "4th Motorcycle", "1th Car", "2th Car"
 ```
 
