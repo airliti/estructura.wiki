@@ -56,8 +56,6 @@ Stable Heap
 
 ### Min Heap, Max Heap? 
 
-<sup>Take a look at the [Require](#require) section to see how to include a `MinHeap` or `MaxHeap` within your code.</sup>
-
 By default a `Heap` is a `MinHeap`. Each item within the Heap is sorted in an ascending fashion.
 
 ```javascript
