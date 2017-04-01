@@ -13,7 +13,22 @@ Heap. Related to the [Stable Heap](https://github.com/airliti/estructura/wiki/St
 
 ### Heap vs. Stable Heap
 
-A Stable Heap will ensure a First In First Out mechanism between each and every item that is equal.
+A Stable Heap will ensure a First In First Out mechanism between each item that is equal.
+
+**Example:** tollbooth.
+
+```
+|   |   |   |   |
+|   |   |   |   |
+|               |
++---+---+---+---+
+    | T | T |
++---+---+---+---+
+|               |
+| M | M | C | C |
+|   | M | C | C |
+|   |   | C | C |
+```
 
 ```javascript
 /**
