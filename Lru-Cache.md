@@ -22,7 +22,7 @@ const LruCache = require('estructura/lru-cache')
 /**
  * @constructor
  * 
- * @param {Number} maxSize
+ * @param {Number} maxSize Is equal to Infinity, if not changed.
  * @param {Number} maxAge Milliseconds. By default set to Infinity.
  */
 const lruCache = new LruCache(maxSize: Number, maxAge: Number)
@@ -30,7 +30,7 @@ const lruCache = new LruCache(maxSize: Number, maxAge: Number)
 
 ### Operation
 
-General Note: the usage of an `Function` or `Object` as an unique identifier is supported.
+**Note**: the usage of an `Function` or `Object` as an unique identifier is supported.
 
 * [#.size](#size)
 * [#.get](#get)
@@ -53,9 +53,9 @@ lruCache.size
 
 ```javascript
 const lruCache = new LruCache()
-lruCache.set('A', 'I am A.')
+lruCache.set('Key-01', 'I am A.')
 
-lruCache.get('A')
+lruCache.get('Key-01')
 >>> I am A.
 ```
 
@@ -66,7 +66,7 @@ lruCache.get('A')
 ```javascript
 const lruCache = new LruCache()
 
-lruCache.set('A', 'I am A.')
+lruCache.set('Key-01', 'I am A.')
 ```
 
 #### #.has
@@ -75,9 +75,9 @@ lruCache.set('A', 'I am A.')
 
 ```javascript
 const lruCache = new LruCache()
-lruCache.set('A', 'I am A.')
+lruCache.set('Key-01', 'I am A.')
 
-lruCache.has('A')
+lruCache.has('Key-01')
 >>> true
 ```
 
@@ -87,7 +87,7 @@ lruCache.has('A')
 
 ```javascript
 const lruCache = new LruCache()
-lruCache.set('A', 'I am A.')
+lruCache.set('Key-01', 'I am A.')
 
-aDeque.delete('A')
+aDeque.delete('Key-01')
 ```
