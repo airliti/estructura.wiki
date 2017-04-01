@@ -30,6 +30,8 @@ const lruCache = new LruCache(maxSize: Number, maxAge: Number)
 
 ### Operation
 
+General Note: the usage of an `Function` or `Object` as an unique identifier is supported.
+
 * [#.size](#size)
 * [#.get](#get)
 * [#.set](#set)
@@ -53,7 +55,7 @@ lruCache.size
 const lruCache = new LruCache()
 lruCache.set('A', 'I am A.')
 
-aDeque.get('A')
+lruCache.get('A')
 >>> I am A.
 ```
 
