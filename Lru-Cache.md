@@ -30,13 +30,13 @@ const lruCache = new LruCache(maxSize: Number, maxAge: Number)
 
 ### Operation
 
-**Note**: the usage of an `Function` or `Object` as an unique identifier is supported.
-
 * [#.size](#size)
 * [#.get](#get)
 * [#.set](#set)
 * [#.has](#has)
 * [#.delete](#delete)
+
+**Note**: the use of an `Function` or `Object` as an unique identifier is supported.
 
 #### #.size
 
