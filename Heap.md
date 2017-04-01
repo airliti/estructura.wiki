@@ -56,12 +56,10 @@ Stable Heap
 
 ### Min Heap, Max Heap?
 
-By default a `Heap` is a `MinHeap`.
+By default a `Heap` is a `MinHeap`. Equal to ASC within a Database environment.
 
 ```javascript
 /**
- * A default Comparator.
- *
  * @param {*} itemA
  * @param {*} itemB
  *
@@ -75,12 +73,10 @@ const defaultComparator = (itemA, itemB) => {
 }
 ```
 
-The `MaxHeap` uses the same `defaultComparator`, but will reverse the output.
+The `MaxHeap` is using the `negatedComparator` by default. Compare is with DESC in a Database environment.
 
 ```javascript
 /**
- * Negate the result from the default Comparator.
- *
  * @param {*} itemA
  * @param {*} itemB
  *
