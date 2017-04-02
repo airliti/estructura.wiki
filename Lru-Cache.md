@@ -30,22 +30,13 @@ const lruCache = new LruCache(maxSize: Number, maxAge: Number)
 
 ### Operation
 
-* [#.size](#size)
 * [#.get](#get)
 * [#.set](#set)
 * [#.has](#has)
 * [#.delete](#delete)
+* [#.prune](#prune)
 
 **Note**: the use of a `Function` or `Object` as an unique identifier is supported.
-
-#### #.size
-
-```javascript
-const lruCache = new LruCache()
-
-lruCache.size
->>> 0
-```
 
 #### #.get
 
@@ -89,5 +80,17 @@ lruCache.has('Key-01')
 const lruCache = new LruCache()
 lruCache.set('Key-01', 'I am A.')
 
-aDeque.delete('Key-01')
+lruCache.delete('Key-01')
+```
+
+#### #.prune
+
+`O(n)`
+
+Go over each item and check whether the `maxAge` has surpassed.
+
+```javascript
+const lruCache = new LruCache()
+
+lruCache.prune()
 ```
