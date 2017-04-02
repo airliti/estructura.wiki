@@ -14,15 +14,15 @@ Least Recently Used Cache.
 
 ### Introduction
 
-To keep the Cache as performant as possible, a trade-off has been implemented to do so. The removal / deletion of an item will take place when:
+To keep the `LruCache` as performant as possible, a trade-off has been implemented to do so. The removal / deletion of an item will take place when:
 
-* An item is being defined through the `.set` method and if the `maxSize` has been exceeded, the Least Recently Used item will be removed from the Cache.
+* An item is being defined through the `.set` method and if the `maxSize` has been exceeded, the Least Recently Used item will be destroyed.
 
 * Or when the `.get` method is activated. If the item is within the Cache, it will then check whether the `insertedOrUpdatedAt` of the Node is still valid based on the configured `maxAge`. If not, the item will be removed.
 
-* Or when you actively use the `.prune` method. But using this option could impose a big performance hit. It will iterate through each item of the Cache and validate whether it should be deleted based on the `maxAge`.
+* Or when you actively use the `.prune` method. But using this option could impose a big performance hit. It will iterate through each item and validate whether it should be deleted based on the `maxAge`.
 
-However, the idea behind the `LruCache` is to cache. If you use the `.get` method frequently, there shouldn't be a problem. If you don't, then you should probably not be using the Cache.
+However, the idea behind the `LruCache` is to cache. If you use the `.get` method frequently, there shouldn't be a problem. If you don't, then you should probably not be using the `LruCache`.
 
 ### Require
 
