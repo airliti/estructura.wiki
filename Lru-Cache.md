@@ -16,11 +16,13 @@ Least Recently Used Cache.
 
 To keep the Cache as performant as possible, a trade-off has been implemented to do so. The removal / deletion of an item will take place when:
 
-* An item is being defined through the `.set` method and if the `maxSize` has been exceeded. The Least Recently Used item will be removed from the Lru Cache.
+* An item is being defined through the `.set` method and if the `maxSize` has been exceeded, the Least Recently Used item will be removed from the Cache.
 
 * Or when the `.get` method is activated. If the item is within the Cache, it will then check whether the `insertedOrUpdatedAt` of the Node is still valid based on the configured `maxAge`. If not, the item will be removed accordingly.
 
 * Or when you actively use the `.prune` method. But using this option could impose a big performance hit. It will iterate through each item of the Cache and validate whether it should be deleted based on the `maxAge`.
+
+Normally, if you configure the Cache optimally, this shouldn't be a problem.
 
 ### Require
 
