@@ -73,7 +73,7 @@ const defaultComparator = (itemA, itemB) => {
 }
 ```
 
-The `MaxHeap` is using the `negatedComparator` by default. When the `.push` method is used, the item you've added will be sorted in a descending manner.
+The `MaxHeap` is using the `negatedComparator` by default. When the `.push()` method is used, the item you've added will be sorted in a descending manner.
 
 ```javascript
 /**
