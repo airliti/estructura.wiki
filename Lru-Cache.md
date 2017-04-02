@@ -36,7 +36,8 @@ const LruCache = require('estructura/lru-cache')
 
 ```javascript
 /**
- * @param {{maxSize: Number, maxAge: Number}} Both the "maxSize" and "maxAge" are set to Infinity by default.
+ * @param {{maxSize: Number, maxAge: Number}} cacheConfig 
+ *     Both the "maxSize" and "maxAge" are set to Infinity by default.
  */
 const lruCache = new LruCache({maxSize: Number, maxAge: Number})
 ```
@@ -50,6 +51,7 @@ const lruCache = new LruCache({maxSize: Number, maxAge: Number})
 * [#.has](#has)
 * [#.delete](#delete)
 * [#.prune](#prune)
+* [#.on](#on)
 
 **Note**: the use of a `Function` or `Object` as an unique identifier is supported.
 
@@ -66,7 +68,7 @@ lruCache.maxSize = 8
 
 #### #.maxAge
 
-Use a value describing the maximum age in Milliseconds.
+Milliseconds.
 
 ```javascript
 const lruCache = new LruCache({maxAge: 60 * 1000})
@@ -132,4 +134,18 @@ Go over each item and check whether the `maxAge` has surpassed.
 const lruCache = new LruCache()
 
 lruCache.prune()
+```
+
+#### #.on
+
+Attach an listener for the "dispose" event, emitted whenever an item is being deleted from the Cache. You can use this event to cleanup after an item is being deleted.
+
+```javascript
+const lruCache = new LruCache({maxSize: 1})
+lruCache.on('dispose', (aValue, uniqueId) => {
+    console.log(aValue) // = "I am being disposed."
+})
+
+lruCache.set('Key-01', 'I am being disposed.')
+lruCache.set('Key-02', 'Push Key-01 out of the Cache.')
 ```
