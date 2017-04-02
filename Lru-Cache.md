@@ -138,7 +138,7 @@ lruCache.prune()
 
 #### #.on
 
-Attach an listener for the "dispose" event, emitted whenever an item is being deleted from the Cache. You can use this event to cleanup after an item is being deleted.
+When an item is being disposed from the Cache, the `dispose` event is being emitted. Use this event to cleanup after an item was deleted from the Cache.
 
 ```javascript
 const lruCache = new LruCache({maxSize: 1})
