@@ -62,7 +62,7 @@ const lruCache = new LruCache({maxSize: Number, maxAge: Number})
 const lruCache = new LruCache({maxSize: 8})
 ```
 
-```
+```javascript
 const lruCache = new LruCache()
 lruCache.maxSize = 8
 ```
