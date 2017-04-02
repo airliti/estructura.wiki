@@ -22,7 +22,7 @@ To keep the Cache as performant as possible, a trade-off has been implemented to
 
 * Or when you actively use the `.prune` method. But using this option could impose a big performance hit. It will iterate through each item of the Cache and validate whether it should be deleted based on the `maxAge`.
 
-However, the idea behind the Cache is to discard the Least Recently Used item whenever the `maxSize` value has been surpassed or when the `maxAge` has been exceeded. If you use the `.set` and `.get` method frequently, not necessarily in that order, then this should NOT impose a problem.
+However, the idea behind the `LruCache` is to cache. If you use the `.get` method frequently, there shouldn't be a problem. If you don't, then you should probably not be using the Cache.
 
 ### Require
 
