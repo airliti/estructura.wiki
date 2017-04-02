@@ -36,16 +36,15 @@ const LruCache = require('estructura/lru-cache')
 
 ```javascript
 /**
- * @constructor
- * 
- * @param {Number} maxSize Is equal to Infinity, if not changed.
- * @param {Number} maxAge Milliseconds. By default set to Infinity.
+ * @param {{maxSize: Number, maxAge: Number}} Both the "maxSize" and "maxAge" are set to Infinity by default.
  */
-const lruCache = new LruCache(maxSize: Number, maxAge: Number)
+const lruCache = new LruCache({maxSize: Number, maxAge: Number})
 ```
 
 ### Operation
 
+* [#.maxSize](#maxsize)
+* [#.maxAge](#maxage)
 * [#.get](#get)
 * [#.set](#set)
 * [#.has](#has)
@@ -53,6 +52,30 @@ const lruCache = new LruCache(maxSize: Number, maxAge: Number)
 * [#.prune](#prune)
 
 **Note**: the use of a `Function` or `Object` as an unique identifier is supported.
+
+#### #.maxSize
+
+```javascript
+const lruCache = new LruCache({maxSize: 8})
+```
+
+```
+const lruCache = new LruCache()
+lruCache.maxSize = 8
+```
+
+#### #.maxAge
+
+Use a value describing the maximum age in Milliseconds.
+
+```javascript
+const lruCache = new LruCache({maxAge: 60 * 1000})
+```
+
+```javascript
+const lruCache = new LruCache()
+lruCache.maxAge = 60 * 1000
+```
 
 #### #.get
 
