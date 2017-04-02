@@ -37,7 +37,8 @@ const LruCache = require('estructura/lru-cache')
 ```javascript
 /**
  * @param {{maxSize: Number, maxAge: Number}} cacheConfig 
- *     Both the "maxSize" and "maxAge" are set to Infinity by default.
+ *     Both the "maxSize" and "maxAge" are set to Infinity by default. The "maxAge" should
+ *     be specified in Milliseconds.
  */
 const lruCache = new LruCache({maxSize: Number, maxAge: Number})
 ```
