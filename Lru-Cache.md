@@ -22,7 +22,7 @@ To keep the Cache as performant as possible, a trade-off has been implemented to
 
 * Or when you actively use the `.prune` method. But using this option could impose a big performance hit. It will iterate through each item of the Cache and validate whether it should be deleted based on the `maxAge`.
 
-Normally, if you configure the Cache optimally, this shouldn't be a problem.
+If you configure the Cache optimally, this shouldn't be a problem.
 
 ### Require
 
