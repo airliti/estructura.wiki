@@ -24,7 +24,7 @@ To keep the `LruCache` as performant as possible, a trade-off has been implement
 
 * Or when you actively use the `.prune()` method. But using this option could impose a big performance hit. It will iterate through each item and validate whether it should be deleted based on the `maxAge`.
 
-However! The idea behind the Lru Cache is to store the most useful data by discarding the Least Recently Used item. If you use the `.get()` method on a frequent basis the trade-off shouldn't impose a problem.
+However! The idea behind the Lru Cache is to store the most useful data by discarding the Least Recently Used item. If you use the `.get()` method on a frequent basis in combination with a well configured `maxSize` and `maxAge` the trade-off shouldn't impose a problem.
 
 ### Require
 
