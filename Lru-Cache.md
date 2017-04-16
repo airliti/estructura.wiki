@@ -16,7 +16,7 @@ Least Recently Used Cache.
 
 To keep the `LruCache` as performant as possible, a trade-off has been implemented to do so. The removal / deletion of an item will take place when:
 
-* An item is being defined through the `.set()` method and if the `maxSize` has been exceeded, the Least Recently Used item will be destroyed.
+* An item is being defined through the `.set()` method and if the `maxSize` has been exceeded, the Least Recently Used item will be destroyed until the `maxSize` criteria has been met.
 
 * When the `.get()` method is activated. If the item is within the Cache, it will then check whether the `insertedOrUpdatedAt` of the Node is still valid based on the configured `maxAge`. If not, the item will be removed.
 
@@ -48,6 +48,8 @@ const lruCache = new LruCache({maxSize: Number, maxAge: Number})
 * [#.maxSize](#maxsize)
 * [#.maxAge](#maxage)
 * [#.get](#get)
+* [#.getOrCreate](#getorcreate)
+* [#.getOrCreateSync](#getorcreatesync)
 * [#.set](#set)
 * [#.has](#has)
 * [#.delete](#delete)
@@ -89,6 +91,34 @@ const lruCache = new LruCache()
 lruCache.set('Key-01', 'I am A.')
 
 lruCache.get('Key-01')
+>>> I am A.
+```
+
+#### #.getOrCreate
+
+A combination of the `.has()`, `.set()` and `.get()`.
+
+`O(1)`
+
+```javascript
+const lruCache = new LruCache()
+
+const aValue = await lruCache.getOrCreate('Key-01', async() => 'I am A.')
+>>> I am A.
+```
+
+If you opt for the `.getOrCreate` method instead of the `.getOrCreateSync` method, it would be useful to use a function that actually has a benefit from being asynchronous.
+
+#### #.getOrCreateSync
+
+Same as `.getOrCreate` but synchronous. The use of the `await` keyword is unnecessary. 
+
+`O(1)`
+
+```javascript
+const lruCache = new LruCache()
+
+const aValue = lruCache.getOrCreateSync('Key-01', () => 'I am A.')
 >>> I am A.
 ```
 
