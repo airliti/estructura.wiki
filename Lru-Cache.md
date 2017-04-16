@@ -96,7 +96,7 @@ lruCache.get('Key-01')
 
 #### #.getOrCreate
 
-A combination of the `.has()`, `.set()` and `.get()`.
+A combination of `.get()` plus `.set()`, and if you do this manually probably `.has()`. If the item can't be retrieved through using the `.get()` method, the supplied function will be executed and the returned value will be stored in the Cache.
 
 `O(1)`
 
@@ -107,11 +107,11 @@ const aValue = await lruCache.getOrCreate('Key-01', async() => 'I am A.')
 >>> I am A.
 ```
 
-If you opt for the `.getOrCreate` method instead of the `.getOrCreateSync` method, it would be useful to use a function that actually has a benefit from being asynchronous.
+Use the `.getOrCreateSync` method if the supplied function doesn't need to be asynchronous, as it would in this example.
 
 #### #.getOrCreateSync
 
-Same as `.getOrCreate` but synchronous. The use of the `await` keyword is unnecessary. 
+Same as `.getOrCreate` but synchronous. The use of the `await` and `async` is unnecessary. 
 
 `O(1)`
 
