@@ -145,7 +145,7 @@ aHeap.size
 
 #### #.push
 
-`O(1)`
+`O(log n)`
 
 ```javascript
 const aHeap = new Heap()
@@ -155,7 +155,7 @@ doubleLinkedList.push('A')
 
 #### #.pop
 
-`O(1)`
+`O(log n)`
 
 ```javascript
 const aHeap = new Heap()
