@@ -38,6 +38,7 @@ const aDeque = Deque.from(['A', 'B', 'C', 'D'])
 * [#.pop](#pop)
 * [#.shift](#shift)
 * [#.peek](#peek)
+* [#.peekFront](#peekfront)
 * [#.peekBack](#peekback)
 * [#.toArray](#toarray)
 
@@ -112,6 +113,12 @@ aDeque.push('B')
 aDeque.peek()
 >>> A
 ```
+
+Alias: `#.peekFront`
+
+#### #.peekFront
+
+`@see #.peek`
 
 #### #.peekBack
 
