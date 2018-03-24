@@ -36,6 +36,7 @@ const doublyLinkedList = DoublyLinkedList.from(['A', 'B', 'C', 'D'])
 * [#.pop](#pop)
 * [#.shift](#shift)
 * [#.peek](#peek)
+* [#.peekFront](#peekfront)
 * [#.peekBack](#peekback)
 * [#.toArray](#toarray)
 
