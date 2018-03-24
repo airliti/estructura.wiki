@@ -36,6 +36,7 @@ const aQueue = Queue.from(['A', 'B', 'C', 'D'])
 * [#.enqueue](#enqueue)
 * [#.dequeue](#dequeue)
 * [#.peek](#peek)
+* [#.peekFront](#peekfront)
 * [#.toArray](#toarray)
 
 #### #.size
@@ -78,6 +79,12 @@ aQueue.enqueue('B')
 aQueue.peek()
 >>> A
 ```
+
+Alias: `#.peekFront`
+
+#### #.peekFront
+
+`@see #.peek`
 
 #### #.toArray
 
