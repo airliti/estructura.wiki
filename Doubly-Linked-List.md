@@ -108,6 +108,8 @@ doublyLinkedList.peek()
 >>> A
 ```
 
+Alias: `#.peekFront`
+
 #### #.peekFront
 
 `@see #.peek`
