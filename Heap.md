@@ -132,6 +132,7 @@ const aHeap = Heap.from(['A', 'B', 'C', 'D'], customComparator)
 * [#.push](#push)
 * [#.pop](#pop)
 * [#.peek](#peek)
+* [#.peekFront](#peekfront)
 * [#.toArray](#toarray)
 
 #### #.size
@@ -178,6 +179,12 @@ aHeap.push('B')
 aHeap.peek()
 >>> A
 ```
+
+Alias: `#.peekFront`
+
+#### #.peekFront
+
+`@see #.peek`
 
 #### #.toArray
 
