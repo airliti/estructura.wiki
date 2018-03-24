@@ -65,7 +65,7 @@ By default a `Heap` is a `MinHeap`. Each item within the Heap is sorted in an as
  *
  * @return {Number}
  */
-const defaultComparator = (itemA, itemB) => {
+const compareFnAscending = (itemA, itemB) => {
     if (itemA > itemB) return +1
     if (itemA < itemB) return -1
 
@@ -73,7 +73,7 @@ const defaultComparator = (itemA, itemB) => {
 }
 ```
 
-The `MaxHeap` is using the `negatedComparator` by default. When the `.push()` method is used, the item you've added will be sorted in a descending manner.
+The `MaxHeap` is using the `compareFnDescending` by default. When the `.push()` method is used, the item you've added will be sorted in a descending manner.
 
 ```javascript
 /**
@@ -82,7 +82,7 @@ The `MaxHeap` is using the `negatedComparator` by default. When the `.push()` me
  *
  * @return {Number}
  */
-const negatedComparator = (itemA, itemB) => -defaultComparator(itemA, itemB)
+const compareFnDescending = (itemA, itemB) => -compareFnAscending(itemA, itemB)
 ```
 
 ### Require
