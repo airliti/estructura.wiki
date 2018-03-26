@@ -10,7 +10,7 @@
 
 * [[Queue|Queue]]
 
-* [[Single Linked List|Single-Linked-List]]
+* [[Singly Linked List|Singly-Linked-List]]
 
 * [[Stable Heap|Stable-Heap]]
 
