@@ -12,6 +12,8 @@
 
 * [[Singly Linked List|Singly-Linked-List]]
 
+* [[Skip List|Skip-List]]
+
 * [[Stable Heap|Stable-Heap]]
 
 ----
