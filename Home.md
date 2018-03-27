@@ -8,6 +8,8 @@
 
 * [[Lru Cache|Lru-Cache]]
 
+* [[Priority Queue|Priority-Queue]]
+
 * [[Queue|Queue]]
 
 * [[Singly Linked List|Singly-Linked-List]]
